@@ -22,10 +22,10 @@
       {
         packages = {
           default = pkgs.buildGoModule {
-            pname = "";
-            version = "";
+            pname = "puppy";
+            version = "1.0";
             src = self;
-            vendorHash = null;
+            vendorHash = "sha256-90huRha5c6AZgKMrlnI3pmZsm6s4Ij59D4U8Ht3FT6E=";
             subPackages = [ "." ];
 
             env.CGO_ENABLED = "0";
